@@ -2,6 +2,8 @@
 
 A lightweight native Windows system-tray utility that reverses printed page order while preserving 100% of the source application's formatting, margins, fonts, and layout, then forwards the reversed job to your selected physical printer.
 
+Created using AI - Gemini 4 Neon and Gemini 4 Hydrogen
+
 Note that make sure dont set this as a default printer! can be configured in windows setting > device > printer
 
 ---
