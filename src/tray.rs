@@ -150,7 +150,7 @@ fn show_context_menu(hwnd: HWND) {
             hmenu,
             MF_POPUP,
             hsubmenu.0 as usize,
-            w!("Select Printer"),
+            w!("Printer"),
         );
 
         let notif_flags = MF_STRING | if notif_enabled { MF_CHECKED } else { MF_UNCHECKED };
